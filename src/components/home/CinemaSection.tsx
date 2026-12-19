@@ -83,6 +83,7 @@ export function CinemaSection({
             {/* Button */}
             <div className="pt-2">
               <Link
+                prefetch={false}
                 href={getPublicPath("sinema", locale)}
                 className="inline-block border border-white text-white hover:bg-white hover:text-black transition-all duration-300 uppercase tracking-[0.2em] text-xs font-semibold py-3.5 px-7 rounded-none cursor-pointer"
               >

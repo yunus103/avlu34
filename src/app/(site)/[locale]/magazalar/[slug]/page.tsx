@@ -233,7 +233,8 @@ export default async function StoreDetailPage({ params }: Props) {
                   {campaigns.map((camp) => {
                     const campUrl = getPublicPath(`/kampanyalar/${camp.slug.current}`, locale as Locale);
                     return (
-                      <Link 
+                      <Link
+                        prefetch={false}
                         key={camp._id}
                         href={campUrl}
                         className="group border border-neutral-200 bg-white hover:border-black transition-all duration-300 flex flex-col overflow-hidden"

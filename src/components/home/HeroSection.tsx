@@ -257,6 +257,7 @@ export function HeroSection({ slides, settings, locale }: HeroSectionProps) {
                           {strings.planVisit}
                         </span>
                         <Link
+                          prefetch={false}
                           href={getPublicPath("ziyaret-plani", locale)}
                           onPointerDown={(e) => e.stopPropagation()}
                           style={textShadowStyle}

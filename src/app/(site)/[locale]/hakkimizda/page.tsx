@@ -167,6 +167,7 @@ export default async function AboutPage({ params }: Props) {
               
               <div className="pt-4 flex flex-wrap justify-center gap-4">
                 <Link
+                  prefetch={false}
                   href={getPublicPath(data.ctaButtonLink, locale as Locale)}
                   className="inline-block border border-neutral-900 text-neutral-900 hover:bg-neutral-900 hover:text-white transition-all duration-300 uppercase tracking-[0.2em] text-xs font-semibold py-3.5 px-8 rounded-none cursor-pointer text-center"
                 >
@@ -174,6 +175,7 @@ export default async function AboutPage({ params }: Props) {
                 </Link>
                 {data.ctaButton2Link && (
                   <Link
+                    prefetch={false}
                     href={getPublicPath(data.ctaButton2Link, locale as Locale)}
                     className="inline-block border border-neutral-900 text-neutral-900 hover:bg-neutral-900 hover:text-white transition-all duration-300 uppercase tracking-[0.2em] text-xs font-semibold py-3.5 px-8 rounded-none cursor-pointer text-center"
                   >

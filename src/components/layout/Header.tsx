@@ -196,7 +196,8 @@ export function Header({
           {/* Sol: Dil Switcher */}
           {isEnglishEnabled ? (
             <div className="flex items-center">
-              <Link 
+              <Link
+                prefetch={false}
                 href={locale === "tr" ? getPublicPath(pathname, "en") : getPublicPath(pathname, "tr")}
                 className="text-xs md:text-sm font-sans font-bold tracking-widest text-neutral-500 hover:text-black transition-colors uppercase"
                 aria-label={locale === "tr" ? "Switch to English" : "Türkçe'ye geç"}
@@ -413,7 +414,8 @@ export function Header({
                               </h4>
                               <div className="flex flex-col gap-1.5">
                                 {[...(searchResults.stores || []), ...(searchResults.dining || [])].slice(0, 5).map((item: any, idx: number) => (
-                                  <Link 
+                                  <Link
+                                    prefetch={false}
                                     key={idx}
                                     href={getPublicPath(item._type === "store" ? `/magazalar/${item.slug}` : `/yeme-icme/${item.slug}`, locale)}
                                     className="text-xs font-sans font-semibold uppercase text-neutral-700 hover:text-black transition-colors"
@@ -433,7 +435,8 @@ export function Header({
                               </h4>
                               <div className="flex flex-col gap-1.5">
                                 {[...(searchResults.campaigns || []), ...(searchResults.events || [])].slice(0, 5).map((item: any, idx: number) => (
-                                  <Link 
+                                  <Link
+                                    prefetch={false}
                                     key={idx}
                                     href={getPublicPath(item._type === "campaign" ? `/kampanyalar/${item.slug}` : `/etkinlikler/${item.slug}`, locale)}
                                     className="text-xs font-sans font-semibold uppercase text-neutral-700 hover:text-black transition-colors"
@@ -453,7 +456,8 @@ export function Header({
                               </h4>
                               <div className="flex flex-col gap-1.5">
                                 {searchResults.storeCategories?.slice(0, 3).map((item: any, idx: number) => (
-                                  <Link 
+                                  <Link
+                                    prefetch={false}
                                     key={`sc-${idx}`}
                                     href={getPublicPath(`/magazalar/${item.slug}`, locale)}
                                     className="text-xs font-sans font-semibold uppercase text-neutral-700 hover:text-black transition-colors"
@@ -462,7 +466,8 @@ export function Header({
                                   </Link>
                                 ))}
                                 {searchResults.foodCategories?.slice(0, 3).map((item: any, idx: number) => (
-                                  <Link 
+                                  <Link
+                                    prefetch={false}
                                     key={`fc-${idx}`}
                                     href={getPublicPath(`/yeme-icme/${item.slug}`, locale)}
                                     className="text-xs font-sans font-semibold uppercase text-neutral-700 hover:text-black transition-colors"
@@ -490,7 +495,8 @@ export function Header({
                                     contact: "/iletisim",
                                   };
                                   return (
-                                    <Link 
+                                    <Link
+                                      prefetch={false}
                                       key={idx}
                                       href={getPublicPath(pagePathMap[key] || "/", locale)}
                                       className="text-xs font-sans font-semibold uppercase text-neutral-700 hover:text-black transition-colors"
@@ -533,7 +539,8 @@ export function Header({
             {/* Mobil Header: Kapat Butonu & Dil */}
             <div className="flex items-center justify-between px-6 py-4 border-b border-neutral-100 shrink-0 bg-white">
               {isEnglishEnabled ? (
-                <Link 
+                <Link
+                  prefetch={false}
                   href={locale === "tr" ? getPublicPath(pathname, "en") : getPublicPath(pathname, "tr")}
                   onClick={() => setMenuOpen(false)}
                   className="text-xs font-sans font-bold tracking-widest text-neutral-500 hover:text-black transition-colors uppercase"
@@ -578,6 +585,7 @@ export function Header({
                     >
                       <div className="flex items-center justify-between">
                         <Link
+                          prefetch={false}
                           href={getPublicPath(item.href, locale)}
                           target={item.openInNewTab ? "_blank" : undefined}
                           rel={item.openInNewTab ? "noopener noreferrer" : undefined}
@@ -623,6 +631,7 @@ export function Header({
                           <div className="flex flex-col gap-3 pl-4 mt-2.5 mb-1 border-l border-neutral-200">
                             {/* View All Option */}
                             <Link
+                              prefetch={false}
                               href={getPublicPath(item.href, locale)}
                               onClick={() => setMenuOpen(false)}
                               className="text-[10px] font-sans font-bold uppercase tracking-wider text-black hover:underline"
@@ -632,6 +641,7 @@ export function Header({
 
                             {item.subLinks!.map((sub, j) => (
                               <Link
+                                prefetch={false}
                                 key={j}
                                 href={getPublicPath(sub.href, locale)}
                                 target={sub.openInNewTab ? "_blank" : undefined}

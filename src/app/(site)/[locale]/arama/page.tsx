@@ -115,6 +115,7 @@ export default async function SearchResultsPage({ params, searchParams }: Props)
                 <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
                   {results.stores.map((item: any) => (
                     <Link
+                      prefetch={false}
                       key={item._id}
                       href={getPublicPath(`/magazalar/${item.slug}`, locale as Locale)}
                       className="group border border-neutral-200 bg-white p-4 xl:p-6 flex flex-col justify-between aspect-[4/3] hover:border-black transition-colors duration-300 rounded-none relative overflow-hidden"
@@ -166,6 +167,7 @@ export default async function SearchResultsPage({ params, searchParams }: Props)
                 <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
                   {results.dining.map((item: any) => (
                     <Link
+                      prefetch={false}
                       key={item._id}
                       href={getPublicPath(`/yeme-icme/${item.slug}`, locale as Locale)}
                       className="group border border-neutral-200 bg-white p-4 xl:p-6 flex flex-col justify-between aspect-[4/3] hover:border-black transition-colors duration-300 rounded-none relative overflow-hidden"
@@ -218,6 +220,7 @@ export default async function SearchResultsPage({ params, searchParams }: Props)
                   {/* Campaigns */}
                   {results.campaigns.map((item: any) => (
                     <Link
+                      prefetch={false}
                       key={item._id}
                       href={getPublicPath(`/kampanyalar/${item.slug}`, locale as Locale)}
                       className="group flex flex-col sm:flex-row border border-neutral-200 hover:border-black transition-colors duration-300 rounded-none bg-white overflow-hidden"
@@ -264,6 +267,7 @@ export default async function SearchResultsPage({ params, searchParams }: Props)
                   {/* Events */}
                   {results.events.map((item: any) => (
                     <Link
+                      prefetch={false}
                       key={item._id}
                       href={getPublicPath(`/etkinlikler/${item.slug}`, locale as Locale)}
                       className="group flex flex-col sm:flex-row border border-neutral-200 hover:border-black transition-colors duration-300 rounded-none bg-white overflow-hidden"
@@ -322,6 +326,7 @@ export default async function SearchResultsPage({ params, searchParams }: Props)
                 <div className="flex flex-wrap gap-4">
                   {results.storeCategories?.map((item: any) => (
                     <Link
+                      prefetch={false}
                       key={item._id}
                       href={getPublicPath(`/magazalar/${item.slug}`, locale as Locale)}
                       className="border border-neutral-200 px-5 py-3 text-xs font-sans font-bold tracking-widest uppercase text-black hover:border-black transition-colors rounded-none bg-white"
@@ -331,6 +336,7 @@ export default async function SearchResultsPage({ params, searchParams }: Props)
                   ))}
                   {results.foodCategories?.map((item: any) => (
                     <Link
+                      prefetch={false}
                       key={item._id}
                       href={getPublicPath(`/yeme-icme/${item.slug}`, locale as Locale)}
                       className="border border-neutral-200 px-5 py-3 text-xs font-sans font-bold tracking-widest uppercase text-black hover:border-black transition-colors rounded-none bg-white"
@@ -359,6 +365,7 @@ export default async function SearchResultsPage({ params, searchParams }: Props)
                     const path = pagePathMap[key] || "/";
                     return (
                       <Link
+                        prefetch={false}
                         key={key}
                         href={getPublicPath(path, locale as Locale)}
                         className="group border border-neutral-200 bg-neutral-50/50 p-6 flex flex-col justify-between hover:border-black hover:bg-white transition-all duration-300 rounded-none h-48"

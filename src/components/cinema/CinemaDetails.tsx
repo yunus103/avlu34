@@ -181,6 +181,7 @@ export function CinemaDetails({ data, locale }: CinemaDetailsProps) {
 
               return (
                 <Link
+                  prefetch={false}
                   key={camp._id}
                   href={campUrl}
                   className="group flex flex-col justify-between rounded-none overflow-hidden"

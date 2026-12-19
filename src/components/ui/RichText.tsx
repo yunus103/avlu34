@@ -72,7 +72,7 @@ const components: PortableTextComponents = {
     link: ({ value, children }) => {
       const isInternal = value?.href?.startsWith("/");
       return isInternal ? (
-        <Link href={value.href} className="underline underline-offset-4 hover:text-primary">
+        <Link prefetch={false} href={value.href} className="underline underline-offset-4 hover:text-primary">
           {children}
         </Link>
       ) : (

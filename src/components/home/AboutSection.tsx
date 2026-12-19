@@ -70,6 +70,7 @@ export function AboutSection({
           {/* Wide Outline Button */}
           <div className="w-full">
             <Link
+              prefetch={false}
               href={getPublicPath("hakkimizda", locale)}
               className="inline-block w-full border border-neutral-950 text-neutral-950 hover:bg-neutral-950 hover:text-white transition-all duration-300 uppercase tracking-[0.2em] text-xs font-semibold py-3.5 rounded-none cursor-pointer text-center"
             >

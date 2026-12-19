@@ -172,6 +172,7 @@ export default async function OfferDetailPage({ params }: Props) {
                         </div>
 
                         <Link
+                          prefetch={false}
                           href={storeUrl}
                           className="flex items-center gap-1 text-[10px] md:text-xs font-sans font-bold uppercase tracking-wider text-neutral-700 hover:text-black border-b border-transparent hover:border-black pb-0.5 transition-all duration-300 shrink-0"
                         >
