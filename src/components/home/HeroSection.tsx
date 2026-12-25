@@ -212,6 +212,7 @@ export function HeroSection({ slides, settings, locale }: HeroSectionProps) {
                     {activeSlide?.ctaLabel && activeSlide?.ctaLink && (
                       <div className="pt-1">
                         <Link
+                          prefetch={false}
                           href={getLocalizedCtaLink(activeSlide.ctaLink)}
                           onPointerDown={(e) => e.stopPropagation()}
                           className="inline-block border border-white/85 text-white hover:bg-white hover:text-black transition-all duration-300 uppercase tracking-[0.2em] text-[10px] md:text-xs font-semibold py-3.5 px-7 rounded-none cursor-pointer"
